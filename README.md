@@ -29,3 +29,6 @@ The application uses JavaScript Fetch API to communicate with a weather API. Whe
 Project Purpose
 
 The main purpose of this project is to practice JavaScript, understand how the Fetch API works, and learn how to get and display data from an external API
+
+live demo link
+https://dagmawit-codes.github.io/weather-app/
