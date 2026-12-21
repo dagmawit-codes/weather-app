@@ -1,0 +1,88 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body background */
+body {
+  font-family: Arial, sans-serif;
+  background: #dff3ff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main weather container */
+.container {
+  background: #ffffff;
+  width: 350px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+h1 {
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+/* Search input */
+input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #87ceeb;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #003366;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button hover effect */
+button:hover {
+  background: #000000;
+  transform: scale(1.03);
+}
+
+/* Weather information */
+.weather {
+  margin-top: 25px;
+  color: #222222;
+}
+
+/* Temperature */
+.temperature {
+  font-size: 45px;
+  font-weight: bold;
+  color: #003366;
+  margin: 15px 0;
+}
+
+/* Weather description */
+.description {
+  font-size: 18px;
+  color: #555555;
+}
+
+/* Weather icon */
+.weather img {
+  width: 100px;
+}
